@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+:root {
+    --laranja-claro: #FF862A;
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #ffd700;
+}
+
+body {
+    background: linear-gradient(135deg, #7b2ff2 0%, #f357a8 100%);
+    font-family: 'Bangers', cursive, Arial, sans-serif;
+    color: #fff;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: #ffffff;
+    background: rgba(34, 0, 51, 0.85);
+    border-bottom: 4px solid #ffd700;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0 8px 24px #0008;
+    padding: 0.2rem 0 !important; /* ainda menor */
+}
+
+
+section {
+    padding-bottom: 2rem; /* reduzido de 5rem para 2rem */
+    margin-bottom: 1.5rem; /* adiciona um espaçamento menor entre seções */
+}
+
+
+.nav-link {
+    color: #ffd700 !important;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #000a;
+    transition: color 0.2s;
+    padding: 0.3rem 1rem !important;
+}
+.nav-link:hover {
+    color: #f357a8 !important;
+}
+
+.menu-acessibilidade .btn {
+    background: #ffd700;
+    color: #7b2ff2;
+    border: none;
+    margin: 2px;
+    font-weight: bold;
+    box-shadow: 2px 2px 8px #0004;
+}
+
+.display-4, h1, h2 {
+    font-family: 'Bangers', cursive, Arial, sans-serif;
+    color: #ffd700;
+    text-shadow: 3px 3px #7b2ff2, 1px 1px #000a;
+}
+
+.inicio-fundo {
+    background: rgba(123, 47, 242, 0.7);
+    border-radius: 30px;
+    box-shadow: 0 8px 32px #0006;
+    padding: 1rem !important; /* reduzido */
+}
+
+.botao-inicio, .btn-primary {
+    background: linear-gradient(90deg, #ffd700 0%, #f357a8 100%);
+    color: #2d0036;
+    border: none;
+    font-size: 1.2rem;
+    font-family: 'Bangers', cursive, Arial, sans-serif;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 16px #0004;
+    transition: transform 0.2s;
+}
+.botao-inicio:hover, .btn-primary:hover {
+    transform: scale(1.08) rotate(-2deg);
+    background: linear-gradient(90deg, #f357a8 0%, #ffd700 100%);
+    color: #fff;
+}
+
+.secao-tropicalia {
+    background: rgba(255, 215, 0, 0.13);
+    border: 2px solid #ffd700;
+    border-radius: 30px;
+    box-shadow: 0 4px 16px #0004;
+    margin-bottom: 2rem;
+    padding: 1rem !important; /* reduzido */
+}
+
+#tropicalia {
+    position: relative;
+    padding-top: 2rem !important; /* reduzido */
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+    background: url('img/flor.png') top right no-repeat,
+        url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 180px 180px;
+    /* Ajuste o tamanho conforme necessário */
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    /* Garante que o conteúdo fica acima das imagens do background */
+}
+
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--laranja-claro);
+}
+
+#galeria {
+    background: none !important; /* Remove qualquer fundo branco */
+    padding: 0 !important;       /* Remove padding extra */
+    margin: 0 !important;        /* Remove margin extra */
+}
+
+.fundo-galeria {
+    background: rgba(34, 0, 51, 0.95); /* Fundo escuro mais opaco */
+    border-radius: 30px;
+    box-shadow: 0 4px 16px #0006;
+    padding: 1rem !important;
+    border: none;
+}
+
+.img-fluid {
+    border: 4px solid #ffd700;
+    box-shadow: 0 4px 16px #f357a8;
+    transition: transform 0.2s;
+}
+.img-fluid:hover {
+    transform: scale(1.08) rotate(-2deg);
+    border-color: #f357a8;
+}
+
+#contato {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    padding: 2rem 0 !important; /* reduzido */
+    /* Espaçamento interno para a seção de contato */
+
+}
+
+.formulario {
+    background: rgba(123, 47, 242, 0.7);
+    border: 2px solid #ffd700;
+    box-shadow: 0 4px 16px #0006;
+    padding: 1rem !important; /* reduzido */
+}
+
+label {
+    color: #ffd700;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+input, textarea {
+    background: #fff;
+    color: #2d0036;
+    border: 2px solid #f357a8;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    border-top: 4px solid #ffd700;
+    border-radius: 30px 30px 0 0;
+    background: rgba(34, 0, 51, 0.95);
+    color: #ffd700;
+    font-size: 1.1rem;
+}
+
+footer i {
+    font-size: 2rem;
+    margin: 0 10px;
+    color: #f357a8;
+    transition: color 0.2s;
+}
+footer i:hover {
+    color: #ffd700;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.esquerda-conteudo h1 {
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    color: #fff;
+    text-shadow: 2px 2px 8px #2d0036cc;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+
+.botao-inicio {
+    background-color: var(--laranja-claro);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--laranja-claro);
+}
+
+
+#tropicalia {
+    position: relative;
+    padding-top: 2rem !important; /* reduzido */
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+    background: url('img/flor.png') top right no-repeat,
+        url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 180px 180px;
+    /* Ajuste o tamanho conforme necessário */
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    /* Garante que o conteúdo fica acima das imagens do background */
+}
+
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--laranja-claro);
+}
+
+#galeria {
+    background: none !important; /* Remove qualquer fundo branco */
+    padding: 0 !important;       /* Remove padding extra */
+    margin: 0 !important;        /* Remove margin extra */
+}
+
+.fundo-galeria {
+    background: rgba(34, 0, 51, 0.95); /* Fundo escuro mais opaco */
+    border-radius: 30px;
+    box-shadow: 0 4px 16px #0006;
+    padding: 1rem !important;
+    border: none;
+}
+
+#contato {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    padding: 2rem 0 !important; /* reduzido */
+    /* Espaçamento interno para a seção de contato */
+
+}
+
+.formulario {
+    background: rgba(123, 47, 242, 0.7);
+    border: 2px solid #ffd700;
+    box-shadow: 0 4px 16px #0006;
+    padding: 1rem !important; /* reduzido */
+}
+
+label {
+    color: #ffd700;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+input, textarea {
+    background: #fff;
+    color: #2d0036;
+    border: 2px solid #f357a8;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    border-top: 4px solid #ffd700;
+    border-radius: 30px 30px 0 0;
+    background: rgba(34, 0, 51, 0.95);
+    color: #ffd700;
+    font-size: 1.1rem;
+}
+
+footer i {
+    font-size: 2rem;
+    margin: 0 10px;
+    color: #f357a8;
+    transition: color 0.2s;
+}
+footer i:hover {
+    color: #ffd700;
+}
+
+.menu-acessibilidade{
+    position: fixed;
+    top:2rem;
+    right:20px;
+    z-index: 1000;
+}
+
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+.apresenta-lista{
+    display: none;
+}
+
+.alto-contraste{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario{
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link{
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary{
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+
+.alto-contraste #tropicalia {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
+.alto-contraste .fundo-galeria {
+    background: none;
+}
+
+.nav-img {
+    width: 90px !important;
+    height: 90px !important;
+}
+
+nav ul.nav {
+    margin-top: 0 !important;
+}
+
+p {
+    font-size: 1.25rem;
+    color: #fff;
+    text-shadow: 1px 1px 4px #2d0036cc;
+    line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main.container {
+    margin-top: 2rem !important; /* reduzido */
+    margin-bottom: 2rem !important;
+}
+
+.pt-5, .my-5, .mt-5, .mb-5 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+}
